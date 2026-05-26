@@ -5,208 +5,552 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>CYBER STUDIOS | Build • Secure • Scale</title>
 
+    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 
     <style>
-        * { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
-        body { background: #050816; color: white; }
-        .hero-glow { background: radial-gradient(circle at center, rgba(37,99,235,0.22), transparent 60%); }
-        .card { transition: 0.35s ease; }
-        .card:hover { transform: translateY(-8px); border-color: #2563eb; }
-        .gradient-text { background: linear-gradient(to right,#60a5fa,#2563eb); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        .glass { background: rgba(255,255,255,0.03); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.08); }
+        * {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #050816;
+            color: white;
+        }
+
+        .hero-glow {
+            background: radial-gradient(circle at center, rgba(37,99,235,0.18), transparent 60%);
+        }
+
+        .glass {
+            background: rgba(255,255,255,0.03);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .card {
+            transition: all 0.35s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: #2563eb;
+        }
+
+        .gradient-text {
+            background: linear-gradient(to right, #60a5fa, #2563eb);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .section-title {
+            font-size: 3rem;
+            font-weight: 800;
+            letter-spacing: -0.04em;
+        }
+
+        .review-card:hover {
+            transform: translateY(-6px);
+        }
     </style>
 </head>
+
 <body>
 
     <!-- NAVBAR -->
-    <nav class="fixed top-0 left-0 right-0 z-50 bg-[#050816]/95 backdrop-blur-xl border-b border-white/5">
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-[#050816]/90 backdrop-blur-xl border-b border-white/5">
         <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+
             <div class="flex items-center gap-3">
-                <div class="w-10 h-10 rounded-2xl bg-blue-600 flex items-center justify-center">
+                <div class="w-10 h-10 rounded-2xl bg-blue-600 flex items-center justify-center shadow-lg shadow-blue-500/30">
                     <i class="fas fa-shield-halved text-white"></i>
                 </div>
-                <h1 class="text-2xl font-bold tracking-tight">CYBER<span class="text-blue-500">.</span>STUDIOS</h1>
+
+                <h1 class="text-2xl font-bold tracking-tight">
+                    CYBER<span class="text-blue-500">.</span>STUDIOS
+                </h1>
             </div>
 
             <div class="hidden md:flex gap-8 text-sm text-zinc-300">
                 <a href="#services" class="hover:text-blue-400 transition">Services</a>
-                <a href="#smart" class="hover:text-blue-400 transition">Smart Defense</a>
-                <a href="#about" class="hover:text-blue-400 transition">About</a>
+                <a href="#process" class="hover:text-blue-400 transition">Process</a>
                 <a href="#reviews" class="hover:text-blue-400 transition">Reviews</a>
+                <a href="#about" class="hover:text-blue-400 transition">About</a>
                 <a href="#contact" class="hover:text-blue-400 transition">Contact</a>
             </div>
 
-            <a href="#contact" class="px-5 py-2.5 rounded-2xl bg-blue-600 hover:bg-blue-700 transition font-medium text-sm">
+            <a href="#contact"
+               class="px-5 py-2.5 rounded-2xl bg-blue-600 hover:bg-blue-700 transition font-medium text-sm">
                 Get Started
             </a>
         </div>
     </nav>
 
-    <!-- HERO -->
+    <!-- HERO SECTION -->
     <section class="min-h-screen flex items-center relative overflow-hidden">
+
         <div class="absolute inset-0 hero-glow"></div>
+
         <div class="max-w-7xl mx-auto px-6 relative z-10 pt-32">
+
             <div class="max-w-4xl">
-                <p class="uppercase tracking-[0.3em] text-blue-400 text-sm mb-6">Modern Digital Solutions</p>
-                <h1 class="text-6xl md:text-7xl font-black leading-tight tracking-tight">
+
+                <p class="uppercase tracking-[0.3em] text-blue-400 text-sm mb-6">
+                    Premium Digital Infrastructure
+                </p>
+
+                <h1 class="text-5xl md:text-7xl font-black leading-tight tracking-tight">
                     BUILD.<br>
                     <span class="gradient-text">SECURE.</span><br>
                     SCALE.
                 </h1>
-                <p class="mt-8 text-zinc-400 text-lg max-w-2xl">CYBER STUDIOS helps businesses build premium digital experiences with modern websites, automation, and strong cybersecurity.</p>
-                
+
+                <p class="mt-8 text-zinc-400 text-lg max-w-2xl leading-relaxed">
+                    CYBER STUDIOS helps businesses establish a powerful online presence through premium websites, automation systems, cybersecurity integration, and scalable digital solutions.
+                </p>
+
                 <div class="mt-10 flex flex-wrap gap-4">
-                    <a href="#contact" class="px-8 py-4 bg-blue-600 hover:bg-blue-700 rounded-2xl font-semibold transition">Book Consultation</a>
-                    <a href="https://wa.me/919319158782" target="_blank" class="px-8 py-4 border border-white/10 hover:border-blue-500 rounded-2xl transition flex items-center gap-2">
-                        <i class="fab fa-whatsapp"></i> WhatsApp
+
+                    <a href="#contact"
+                       class="px-8 py-4 bg-blue-600 hover:bg-blue-700 rounded-2xl font-semibold transition shadow-lg shadow-blue-500/20">
+                        Book Consultation
                     </a>
+
+                    <a href="https://wa.me/919319158782"
+                       target="_blank"
+                       class="px-8 py-4 border border-white/10 hover:border-blue-500 rounded-2xl transition flex items-center gap-2">
+                        <i class="fab fa-whatsapp"></i>
+                        WhatsApp
+                    </a>
+
                 </div>
             </div>
         </div>
     </section>
 
     <!-- SERVICES -->
-    <section id="services" class="py-24">
+    <section id="services" class="py-28 border-t border-white/5">
         <div class="max-w-7xl mx-auto px-6">
-            <div class="mb-14">
-                <p class="text-blue-400 uppercase tracking-[0.25em] text-sm mb-4">What We Offer</p>
-                <h2 class="text-5xl font-bold tracking-tight">Our Services</h2>
+
+            <div class="mb-16 text-center">
+                <p class="text-blue-400 uppercase tracking-[0.25em] text-sm mb-4">
+                    Services
+                </p>
+
+                <h2 class="section-title">
+                    What We Provide
+                </h2>
             </div>
-            
+
             <div class="grid md:grid-cols-3 gap-6">
+
                 <div class="card glass rounded-3xl p-8">
                     <div class="w-14 h-14 rounded-2xl bg-blue-600/20 flex items-center justify-center mb-6">
                         <i class="fas fa-code text-blue-400 text-xl"></i>
                     </div>
-                    <h3 class="text-2xl font-semibold mb-3">Web Development</h3>
-                    <p class="text-zinc-400">Premium, high-performance websites with modern design and seamless user experience.</p>
+
+                    <h3 class="text-2xl font-semibold mb-3">
+                        Website Development
+                    </h3>
+
+                    <p class="text-zinc-400 leading-relaxed">
+                        Modern responsive websites optimized for speed, conversion, SEO, and premium branding.
+                    </p>
                 </div>
+
                 <div class="card glass rounded-3xl p-8">
                     <div class="w-14 h-14 rounded-2xl bg-blue-600/20 flex items-center justify-center mb-6">
                         <i class="fas fa-shield-halved text-blue-400 text-xl"></i>
                     </div>
-                    <h3 class="text-2xl font-semibold mb-3">Cybersecurity</h3>
-                    <p class="text-zinc-400">Enterprise-grade security, monitoring, penetration testing, and threat protection.</p>
+
+                    <h3 class="text-2xl font-semibold mb-3">
+                        Cybersecurity Solutions
+                    </h3>
+
+                    <p class="text-zinc-400 leading-relaxed">
+                        Security-first infrastructure, vulnerability awareness, secure hosting practices, and digital protection.
+                    </p>
                 </div>
+
                 <div class="card glass rounded-3xl p-8">
                     <div class="w-14 h-14 rounded-2xl bg-blue-600/20 flex items-center justify-center mb-6">
                         <i class="fas fa-bolt text-blue-400 text-xl"></i>
                     </div>
-                    <h3 class="text-2xl font-semibold mb-3">Automation & AI</h3>
-                    <p class="text-zinc-400">Smart workflows, lead systems, and AI-powered automation for business efficiency.</p>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- SMART AI DEFENSE -->
-    <section id="smart" class="py-24 border-t border-white/5 bg-[#0a0f24]">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="grid md:grid-cols-2 gap-16 items-center">
-                <div>
-                    <p class="text-blue-400 text-sm tracking-[0.25em] mb-4">NEXT-GEN PROTECTION</p>
-                    <h2 class="text-5xl font-bold tracking-tight">Smart AI Defense<br>System</h2>
-                    <p class="mt-6 text-zinc-400 text-lg">Our intelligent security model runs 24/7, learning from millions of threats to protect your systems in real-time.</p>
+                    <h3 class="text-2xl font-semibold mb-3">
+                        Business Automation
+                    </h3>
+
+                    <p class="text-zinc-400 leading-relaxed">
+                        Lead systems, automated email workflows, smart forms, and scalable digital automation.
+                    </p>
                 </div>
-                <div class="glass rounded-3xl p-10">
-                    <div class="text-center">
-                        <i class="fas fa-laptop text-blue-400 text-6xl mb-4"></i>
-                        <h3 class="text-2xl font-semibold">AI Security Engine</h3>
-                        <p class="text-emerald-400 mt-1">Running • 99.98% Uptime</p>
+
+                <div class="card glass rounded-3xl p-8">
+                    <div class="w-14 h-14 rounded-2xl bg-blue-600/20 flex items-center justify-center mb-6">
+                        <i class="fas fa-chart-line text-blue-400 text-xl"></i>
                     </div>
+
+                    <h3 class="text-2xl font-semibold mb-3">
+                        Brand Presence
+                    </h3>
+
+                    <p class="text-zinc-400 leading-relaxed">
+                        Helping businesses establish a premium and trustworthy digital identity.
+                    </p>
                 </div>
+
+                <div class="card glass rounded-3xl p-8">
+                    <div class="w-14 h-14 rounded-2xl bg-blue-600/20 flex items-center justify-center mb-6">
+                        <i class="fas fa-mobile-screen text-blue-400 text-xl"></i>
+                    </div>
+
+                    <h3 class="text-2xl font-semibold mb-3">
+                        Mobile Optimization
+                    </h3>
+
+                    <p class="text-zinc-400 leading-relaxed">
+                        Every website is fully responsive and optimized for mobile-first experiences.
+                    </p>
+                </div>
+
+                <div class="card glass rounded-3xl p-8">
+                    <div class="w-14 h-14 rounded-2xl bg-blue-600/20 flex items-center justify-center mb-6">
+                        <i class="fas fa-cloud text-blue-400 text-xl"></i>
+                    </div>
+
+                    <h3 class="text-2xl font-semibold mb-3">
+                        Cloud Deployment
+                    </h3>
+
+                    <p class="text-zinc-400 leading-relaxed">
+                        Fast and secure deployment infrastructure using modern cloud hosting platforms.
+                    </p>
+                </div>
+
             </div>
         </div>
     </section>
 
-    <!-- ABOUT -->
-    <section id="about" class="py-24 border-t border-white/5">
+    <!-- PROCESS SECTION -->
+    <section id="process" class="py-28 border-t border-white/5">
         <div class="max-w-7xl mx-auto px-6">
-            <div class="max-w-3xl">
-                <p class="text-blue-400 text-sm tracking-[0.25em] mb-4">About Us</p>
-                <h2 class="text-5xl font-bold tracking-tight">Digital Systems Built For Growth</h2>
-                <p class="mt-6 text-zinc-400 text-lg">CYBER STUDIOS was founded with a clear mission: help ambitious businesses build secure, modern, and scalable digital infrastructure. We combine design excellence with strong cybersecurity practices.</p>
+
+            <div class="text-center mb-16">
+                <p class="text-blue-400 uppercase tracking-[0.25em] text-sm mb-4">
+                    Process
+                </p>
+
+                <h2 class="section-title">
+                    How We Work
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-6">
+
+                <div class="glass rounded-3xl p-8 text-center">
+                    <div class="text-4xl font-black text-blue-500 mb-4">01</div>
+                    <h3 class="text-xl font-semibold mb-3">Consultation</h3>
+                    <p class="text-zinc-400">Understanding your business and goals.</p>
+                </div>
+
+                <div class="glass rounded-3xl p-8 text-center">
+                    <div class="text-4xl font-black text-blue-500 mb-4">02</div>
+                    <h3 class="text-xl font-semibold mb-3">Strategy</h3>
+                    <p class="text-zinc-400">Planning the right digital infrastructure.</p>
+                </div>
+
+                <div class="glass rounded-3xl p-8 text-center">
+                    <div class="text-4xl font-black text-blue-500 mb-4">03</div>
+                    <h3 class="text-xl font-semibold mb-3">Development</h3>
+                    <p class="text-zinc-400">Building clean, scalable, secure systems.</p>
+                </div>
+
+                <div class="glass rounded-3xl p-8 text-center">
+                    <div class="text-4xl font-black text-blue-500 mb-4">04</div>
+                    <h3 class="text-xl font-semibold mb-3">Launch</h3>
+                    <p class="text-zinc-400">Deploying and optimizing your presence.</p>
+                </div>
+
             </div>
         </div>
     </section>
 
     <!-- REVIEWS -->
-    <section id="reviews" class="py-24 border-t border-white/5">
+    <section id="reviews" class="py-28 border-t border-white/5">
         <div class="max-w-7xl mx-auto px-6">
-            <div class="mb-14">
-                <p class="text-blue-400 text-sm tracking-[0.25em] mb-4">Testimonials</p>
-                <h2 class="text-5xl font-bold tracking-tight">What Our Clients Say</h2>
+
+            <div class="text-center mb-16">
+                <p class="text-blue-400 uppercase tracking-[0.25em] text-sm mb-4">
+                    Reviews
+                </p>
+
+                <h2 class="section-title">
+                    Client Feedback
+                </h2>
             </div>
-            
+
             <div class="grid md:grid-cols-3 gap-6">
-                <div class="glass rounded-3xl p-8">
-                    <div class="flex gap-1 text-yellow-400 mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-                    <p class="text-zinc-300">"CYBER STUDIOS built us a secure and beautiful website. Their cybersecurity integration is top notch."</p>
-                    <div class="mt-6 text-sm">— Priya Sharma, CEO @ TechNova</div>
+
+                <div class="review-card glass rounded-3xl p-8 transition duration-300">
+                    <div class="flex gap-1 text-yellow-400 mb-5">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+
+                    <p class="text-zinc-400 leading-relaxed mb-6">
+                        “Very professional design and smooth communication. The website significantly improved our online presence.”
+                    </p>
+
+                    <h4 class="font-semibold">Local Business Client</h4>
                 </div>
-                <div class="glass rounded-3xl p-8">
-                    <div class="flex gap-1 text-yellow-400 mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
-                    <p class="text-zinc-300">"The automation systems they built saved us hours every week. Extremely professional team."</p>
-                    <div class="mt-6 text-sm">— Rahul Mehta, Founder @ Growthly</div>
+
+                <div class="review-card glass rounded-3xl p-8 transition duration-300">
+                    <div class="flex gap-1 text-yellow-400 mb-5">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+
+                    <p class="text-zinc-400 leading-relaxed mb-6">
+                        “Modern UI, fast delivery, and excellent responsiveness. Everything was handled professionally.”
+                    </p>
+
+                    <h4 class="font-semibold">Startup Client</h4>
                 </div>
-                <div class="glass rounded-3xl p-8">
-                    <div class="flex gap-1 text-yellow-400 mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-                    <p class="text-zinc-300">"Best decision we made. Their security-first approach gave us complete peace of mind."</p>
-                    <div class="mt-6 text-sm">— Ananya Rao, CTO @ FinSecure</div>
+
+                <div class="review-card glass rounded-3xl p-8 transition duration-300">
+                    <div class="flex gap-1 text-yellow-400 mb-5">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+
+                    <p class="text-zinc-400 leading-relaxed mb-6">
+                        “Great experience overall. The automation and contact system setup saved us a lot of manual work.”
+                    </p>
+
+                    <h4 class="font-semibold">Service Business</h4>
                 </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-28 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+
+                <div>
+                    <p class="text-blue-400 uppercase tracking-[0.25em] text-sm mb-4">
+                        About
+                    </p>
+
+                    <h2 class="section-title mb-8">
+                        Digital Systems Built For Growth
+                    </h2>
+
+                    <p class="text-zinc-400 leading-relaxed text-lg">
+                        CYBER STUDIOS creates premium digital systems for businesses looking to scale online. We combine design, technology, automation, and security into modern scalable solutions.
+                    </p>
+                </div>
+
+                <div class="glass rounded-[2rem] p-10 border border-white/10">
+                    <div class="space-y-8">
+
+                        <div>
+                            <h3 class="text-4xl font-bold text-blue-400">24/7</h3>
+                            <p class="text-zinc-400 mt-2">Support & monitoring capability</p>
+                        </div>
+
+                        <div>
+                            <h3 class="text-4xl font-bold text-blue-400">Modern</h3>
+                            <p class="text-zinc-400 mt-2">Premium UI & scalable architecture</p>
+                        </div>
+
+                        <div>
+                            <h3 class="text-4xl font-bold text-blue-400">Secure</h3>
+                            <p class="text-zinc-400 mt-2">Security-first digital infrastructure</p>
+                        </div>
+
+                    </div>
+                </div>
+
             </div>
         </div>
     </section>
 
     <!-- CONTACT -->
-    <section id="contact" class="py-24 border-t border-white/5">
+    <section id="contact" class="py-28 border-t border-white/5">
+
         <div class="max-w-7xl mx-auto px-6">
-            <div class="mb-14">
-                <p class="text-blue-400 text-sm tracking-[0.25em] mb-4">Contact</p>
-                <h2 class="text-5xl font-bold tracking-tight">Let’s Build Something Powerful</h2>
+
+            <div class="mb-14 text-center">
+                <p class="text-blue-400 uppercase tracking-[0.25em] text-sm mb-4">
+                    Contact
+                </p>
+
+                <h2 class="section-title">
+                    Let’s Build Something Powerful
+                </h2>
             </div>
 
             <div class="grid md:grid-cols-2 gap-16">
-                <!-- Form -->
-                <form action="https://formspree.io/f/mwvzrarn" method="POST" class="space-y-5">
-                    <input type="text" name="name" placeholder="Full Name" required class="w-full bg-[#0b1020] border border-white/10 rounded-2xl px-5 py-4 focus:border-blue-500 outline-none">
-                    <input type="email" name="email" placeholder="Email Address" required class="w-full bg-[#0b1020] border border-white/10 rounded-2xl px-5 py-4 focus:border-blue-500 outline-none">
-                    <textarea name="message" placeholder="Tell us about your project..." rows="6" required class="w-full bg-[#0b1020] border border-white/10 rounded-3xl px-5 py-4 focus:border-blue-500 outline-none"></textarea>
-                    <button type="submit" class="w-full py-4 rounded-2xl bg-blue-600 hover:bg-blue-700 transition font-semibold">Submit Inquiry</button>
+
+                <!-- FORM -->
+                <form id="contact-form" class="space-y-5">
+
+                    <input
+                        type="text"
+                        name="name"
+                        placeholder="Full Name"
+                        required
+                        class="w-full bg-[#0b1020] border border-white/10 rounded-2xl px-5 py-4 outline-none focus:border-blue-500"
+                    >
+
+                    <input
+                        type="email"
+                        name="email"
+                        placeholder="Email Address"
+                        required
+                        class="w-full bg-[#0b1020] border border-white/10 rounded-2xl px-5 py-4 outline-none focus:border-blue-500"
+                    >
+
+                    <textarea
+                        name="message"
+                        placeholder="Tell us about your project..."
+                        rows="6"
+                        required
+                        class="w-full bg-[#0b1020] border border-white/10 rounded-3xl px-5 py-4 outline-none focus:border-blue-500"
+                    ></textarea>
+
+                    <button
+                        type="submit"
+                        class="w-full py-4 rounded-2xl bg-blue-600 hover:bg-blue-700 transition font-semibold"
+                    >
+                        Submit Inquiry
+                    </button>
+
+                    <p id="form-status" class="text-green-400 text-sm hidden">
+                        Message sent successfully.
+                    </p>
+
                 </form>
 
-                <!-- Contact Info -->
+                <!-- INFO -->
                 <div class="space-y-8">
+
                     <div class="glass rounded-3xl p-8">
-                        <h3 class="text-2xl font-semibold mb-6">Contact Information</h3>
+
+                        <h3 class="text-2xl font-semibold mb-6">
+                            Contact Information
+                        </h3>
+
                         <div class="space-y-5 text-zinc-300">
+
                             <div class="flex items-center gap-4">
                                 <i class="fas fa-envelope text-blue-400"></i>
-                                <a href="mailto:t05643876@gmail.com" class="hover:text-blue-400">t05643876@gmail.com</a>
+
+                                <a href="mailto:contact.cyberstudios@gmail.com" class="hover:text-blue-400 transition">
+                                    contact.cyberstudios@gmail.com
+                                </a>
                             </div>
+
                             <div class="flex items-center gap-4">
                                 <i class="fab fa-whatsapp text-green-400"></i>
-                                <a href="https://wa.me/919319158782" class="hover:text-green-400">+91 9319158782</a>
+
+                                <a href="https://wa.me/919319158782" class="hover:text-green-400 transition">
+                                    +91 9319158782
+                                </a>
                             </div>
+
                             <div class="flex items-center gap-4">
-                                <i class="fab fa-telegram text-sky-400"></i>
-                                <a href="https://t.me/+919319158782" class="hover:text-sky-400">Telegram</a>
+                                <i class="fab fa-github text-white"></i>
+
+                                <span>
+                                    CYBER STUDIOS
+                                </span>
                             </div>
+
                         </div>
                     </div>
+
+                    <div class="glass rounded-3xl p-8">
+                        <p class="text-zinc-400 leading-relaxed">
+                            We help businesses create modern digital systems with premium UI, scalable infrastructure, and automation.
+                        </p>
+                    </div>
+
                 </div>
+
             </div>
         </div>
     </section>
 
+    <!-- FOOTER -->
     <footer class="border-t border-white/5 py-8">
-        <div class="max-w-7xl mx-auto px-6 text-center text-zinc-500 text-sm">
-            © 2026 CYBER STUDIOS. All rights reserved.
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+
+            <p class="text-zinc-500 text-sm">
+                © 2026 CYBER STUDIOS. All rights reserved.
+            </p>
+
+            <p class="text-zinc-500 text-sm">
+                BUILD • SECURE • SCALE
+            </p>
+
         </div>
     </footer>
+
+    <!-- FORM SCRIPT -->
+    <script>
+        const form = document.getElementById("contact-form");
+        const status = document.getElementById("form-status");
+
+        form.addEventListener("submit", async function(e) {
+
+            e.preventDefault();
+
+            const data = new FormData(form);
+
+            const response = await fetch("https://formspree.io/f/mwvzrarn", {
+                method: "POST",
+                body: data,
+                headers: {
+                    'Accept': 'application/json'
+                }
+            });
+
+            if (response.ok) {
+
+                status.classList.remove("hidden");
+                form.reset();
+
+            } else {
+
+                status.innerHTML = "Something went wrong.";
+                status.classList.remove("hidden");
+            }
+        });
+    </script>
 
 </body>
 </html>
